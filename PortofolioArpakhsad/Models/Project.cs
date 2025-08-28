@@ -1,4 +1,6 @@
-﻿namespace PortofolioArpakhsad.Models
+﻿
+
+namespace PortofolioArpakhsad.Models
 {
     public class Project
     {
